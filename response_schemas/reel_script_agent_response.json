@@ -1,0 +1,36 @@
+{
+  "agent_name": "Reel Script Agent",
+  "agent_id": "6998a9cb11c834a827fbb545",
+  "description": "Generates a ready-to-film Instagram Reel script including a scroll-stopping hook, scene-by-scene breakdown with visual/action directions, voiceover text, trending audio suggestions, hashtag set (15-20), and a closing CTA for self-development content.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "hook": "string",
+    "script_scenes": [
+      {
+        "scene_number": "number",
+        "visual_direction": "string",
+        "voiceover": "string",
+        "duration": "string"
+      }
+    ],
+    "audio_suggestions": ["string"],
+    "hashtags": ["string"],
+    "cta": "string"
+  },
+  "example_response": {
+    "hook": "sample string",
+    "script_scenes": [
+      {
+        "scene_number": 0,
+        "visual_direction": "sample string",
+        "voiceover": "sample string",
+        "duration": "sample string"
+      }
+    ],
+    "audio_suggestions": ["sample string"],
+    "hashtags": ["sample string"],
+    "cta": "sample string"
+  }
+}

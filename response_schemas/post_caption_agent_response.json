@@ -1,0 +1,22 @@
+{
+  "agent_name": "Post Caption Agent",
+  "agent_id": "6998a9cb1993340794755284",
+  "description": "Writes a complete Instagram static post including an attention-grabbing opening line, educational body with actionable tips, visual concept suggestion, hashtag strategy (20-25 mixed reach), and engagement-driving CTA for self-development content.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "opening_hook": "string",
+    "caption_body": "string",
+    "visual_suggestion": "string",
+    "hashtags": ["string"],
+    "cta": "string"
+  },
+  "example_response": {
+    "opening_hook": "sample string",
+    "caption_body": "sample string",
+    "visual_suggestion": "sample string",
+    "hashtags": ["sample string"],
+    "cta": "sample string"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "agent_name": "Carousel Planner Agent",
+  "agent_id": "6998a9cc11c834a827fbb547",
+  "description": "Designs a full Instagram carousel (8-10 slides) with slide-by-slide content including cover slide hook, educational content slides, visual layout direction, final CTA slide, caption, and hashtag set for self-development content.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "cover_slide": {
+      "headline": "string",
+      "visual_direction": "string"
+    },
+    "slides": [
+      {
+        "slide_number": "number",
+        "headline": "string",
+        "body_text": "string",
+        "visual_direction": "string"
+      }
+    ],
+    "cta_slide": {
+      "cta_text": "string",
+      "visual_direction": "string"
+    },
+    "caption": "string",
+    "hashtags": ["string"],
+    "content_cta": "string"
+  },
+  "example_response": {
+    "cover_slide": {
+      "headline": "sample string",
+      "visual_direction": "sample string"
+    },
+    "slides": [
+      {
+        "slide_number": 0,
+        "headline": "sample string",
+        "body_text": "sample string",
+        "visual_direction": "sample string"
+      }
+    ],
+    "cta_slide": {
+      "cta_text": "sample string",
+      "visual_direction": "sample string"
+    },
+    "caption": "sample string",
+    "hashtags": ["sample string"],
+    "content_cta": "sample string"
+  }
+}

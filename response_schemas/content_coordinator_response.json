@@ -1,0 +1,114 @@
+{
+  "agent_name": "Content Coordinator",
+  "agent_id": "6998a9e55a9c7fdff31ee60e",
+  "description": "Receives the user's topic/idea, routes it to all three sub-agents with context about the self-development niche, educational tone, and required elements. Aggregates all outputs into a single organized content package.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "topic": "string",
+    "reel_script": {
+      "hook": "string",
+      "script_scenes": [
+        {
+          "scene_number": "number",
+          "visual_direction": "string",
+          "voiceover": "string",
+          "duration": "string"
+        }
+      ],
+      "audio_suggestions": [
+        "string"
+      ],
+      "hashtags": [
+        "string"
+      ],
+      "cta": "string"
+    },
+    "post_caption": {
+      "opening_hook": "string",
+      "caption_body": "string",
+      "visual_suggestion": "string",
+      "hashtags": [
+        "string"
+      ],
+      "cta": "string"
+    },
+    "carousel": {
+      "cover_slide": {
+        "headline": "string",
+        "visual_direction": "string"
+      },
+      "slides": [
+        {
+          "slide_number": "number",
+          "headline": "string",
+          "body_text": "string",
+          "visual_direction": "string"
+        }
+      ],
+      "cta_slide": {
+        "cta_text": "string",
+        "visual_direction": "string"
+      },
+      "caption": "string",
+      "hashtags": [
+        "string"
+      ],
+      "content_cta": "string"
+    }
+  },
+  "example_response": {
+    "topic": "sample string",
+    "reel_script": {
+      "hook": "sample string",
+      "script_scenes": [
+        {
+          "scene_number": 0,
+          "visual_direction": "sample string",
+          "voiceover": "sample string",
+          "duration": "sample string"
+        }
+      ],
+      "audio_suggestions": [
+        "sample string"
+      ],
+      "hashtags": [
+        "sample string"
+      ],
+      "cta": "sample string"
+    },
+    "post_caption": {
+      "opening_hook": "sample string",
+      "caption_body": "sample string",
+      "visual_suggestion": "sample string",
+      "hashtags": [
+        "sample string"
+      ],
+      "cta": "sample string"
+    },
+    "carousel": {
+      "cover_slide": {
+        "headline": "sample string",
+        "visual_direction": "sample string"
+      },
+      "slides": [
+        {
+          "slide_number": 0,
+          "headline": "sample string",
+          "body_text": "sample string",
+          "visual_direction": "sample string"
+        }
+      ],
+      "cta_slide": {
+        "cta_text": "sample string",
+        "visual_direction": "sample string"
+      },
+      "caption": "sample string",
+      "hashtags": [
+        "sample string"
+      ],
+      "content_cta": "sample string"
+    }
+  }
+}

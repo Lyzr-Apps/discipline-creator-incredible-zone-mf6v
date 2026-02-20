@@ -1,0 +1,54 @@
+{
+  "app_name": "InstaCreate - Instagram Content Generator for Self-Development",
+  "pattern": "manager-subagent",
+  "agents": {
+    "reel_script_agent": {
+      "agent_id": "6998a9cb11c834a827fbb545",
+      "name": "Reel Script Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.7,
+      "top_p": 0.95
+    },
+    "post_caption_agent": {
+      "agent_id": "6998a9cb1993340794755284",
+      "name": "Post Caption Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.7,
+      "top_p": 0.95
+    },
+    "carousel_planner_agent": {
+      "agent_id": "6998a9cc11c834a827fbb547",
+      "name": "Carousel Planner Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.7,
+      "top_p": 0.95
+    },
+    "content_coordinator": {
+      "agent_id": "6998a9e55a9c7fdff31ee60e",
+      "name": "Content Coordinator",
+      "type": "manager",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "top_p": 1,
+      "managed_agents": [
+        "6998a9cb11c834a827fbb545",
+        "6998a9cb1993340794755284",
+        "6998a9cc11c834a827fbb547"
+      ]
+    }
+  },
+  "primary_agent_id": "6998a9e55a9c7fdff31ee60e",
+  "all_agent_ids": [
+    "6998a9cb11c834a827fbb545",
+    "6998a9cb1993340794755284",
+    "6998a9cc11c834a827fbb547",
+    "6998a9e55a9c7fdff31ee60e"
+  ]
+}
